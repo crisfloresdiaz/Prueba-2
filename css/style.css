@@ -1,0 +1,227 @@
+@import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Lora:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+
+:root {
+  --menu-hover: #cd9b33;
+  --color-general: #666;
+  --color-titulos: #000;
+  --color-footer-bg: #22202e;
+  --color-footer: #ccc;
+  --color-gold: #cd9b33;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: 'Lora', serif;
+  font-size: 15px;
+  color: var(--color-general);
+}
+
+header {
+  background-color: #fff;
+  padding: 5px 0;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.navbar-brand img { width: 100px; }
+.navbar-nav .nav-link {
+  font-family: 'Lora', serif;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--color-titulos) !important;
+  padding: 0 14px !important;
+  position: relative;
+}
+.navbar-nav .nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -3px; left: 50%; right: 50%;
+  height: 2px;
+  background: var(--color-gold);
+  transition: all .3s;
+}
+.navbar-nav .nav-link:hover::after,
+.navbar-nav .nav-item.active .nav-link::after {
+  left: 14px; right: 14px;
+}
+.navbar-nav .nav-link:hover { color: var(--color-gold) !important; }
+.nav-icons a { color: var(--color-titulos); font-size: 17px; margin-left: 12px; }
+.nav-icons a:hover { color: var(--color-gold); }
+.cart-count {
+  background: var(--color-gold);
+  color: #fff;
+  border-radius: 50%;
+  font-size: 10px;
+  padding: 1px 5px;
+  position: relative; top: -8px; left: -6px;
+}
+
+#heroCarousel { background: #faf6f0; }
+.carousel-item { position: relative; text-align: center; padding: 40px 0 20px; }
+.carousel-item img.slide-img {
+  max-height: 360px;
+  object-fit: contain;
+  margin: 0 auto;
+  display: block;
+}
+.badge-50 {
+  position: absolute;
+  top: 30px; left: 80px;
+  background: var(--color-gold);
+  color: #fff;
+  font-family: 'Kaushan Script', cursive;
+  font-size: 22px;
+  width: 80px; height: 80px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 4px 15px rgba(205,155,51,.4);
+}
+.btn-order {
+  border: 2px solid var(--color-gold);
+  color: var(--color-gold);
+  background: transparent;
+  font-family: 'Lora', serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 10px 36px;
+  margin-top: 18px;
+  display: inline-block;
+  transition: all .3s;
+}
+.btn-order:hover { background: var(--color-gold); color: #fff; }
+.carousel-control-prev,
+.carousel-control-next {
+  width: 44px; height: 44px;
+  background: #000;
+  top: 50%; transform: translateY(-50%);
+  border-radius: 0;
+  opacity: 1;
+}
+.carousel-control-prev { left: 0; }
+.carousel-control-next { right: 0; }
+.carousel-control-prev-icon,
+.carousel-control-next-icon { width: 18px; height: 18px; }
+
+#delicieux {
+  padding: 70px 0 60px;
+  text-align: center;
+}
+#delicieux .section-title {
+  font-family: 'Kaushan Script', cursive;
+  font-size: 42px;
+  color: var(--color-titulos);
+  margin-bottom: 4px;
+}
+#delicieux .section-subtitle {
+  font-family: 'Lora', serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--color-titulos);
+  margin-bottom: 6px;
+}
+.divider-wheat {
+  color: var(--color-gold);
+  font-size: 22px;
+  margin-bottom: 50px;
+  display: block;
+  letter-spacing: 4px;
+}
+.award-card { padding: 10px 20px 20px; }
+.award-card img { width: 80px; margin-bottom: 16px; }
+.award-card h4 {
+  font-family: 'Lora', serif;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--color-titulos);
+  margin-bottom: 4px;
+}
+.award-card h5 {
+  font-family: 'Lora', serif;
+  font-style: italic;
+  font-size: 14px;
+  color: var(--color-titulos);
+  margin-bottom: 14px;
+}
+.award-card p {
+  font-size: 14px;
+  color: var(--color-general);
+  line-height: 1.7;
+}
+
+#intro { padding: 60px 0; background: #faf6f0; }
+.intro-img-wrap { position: relative; }
+.intro-img-wrap img { max-width: 100%; }
+.intro-quote { padding: 30px 40px; display: flex; align-items: center; height: 100%; }
+.intro-quote blockquote {
+  font-family: 'Lora', serif;
+  font-size: 18px;
+  font-style: italic;
+  color: var(--color-titulos);
+  line-height: 1.8;
+  margin: 0 0 20px;
+  border: none;
+}
+.intro-quote blockquote::before { content: '\201C'; }
+.intro-quote blockquote::after { content: '\201D'; }
+.quote-attr {
+  font-family: 'Lora', serif;
+  font-size: 13px;
+  color: var(--color-general);
+  margin-bottom: 10px;
+  display: block;
+}
+.intro-quote img.signature { max-width: 130px; }
+
+/* ===== FOOTER ===== */
+footer { background-color: var(--color-footer-bg); color: var(--color-footer); }
+.footer-main { padding: 60px 0 40px; }
+.footer-logo img { width: 130px; margin-bottom: 16px; }
+.footer-col p { font-size: 13px; line-height: 1.8; color: var(--color-footer); }
+.footer-col h5 {
+  font-family: 'Lora', serif;
+  font-weight: 700;
+  font-size: 15px;
+  color: #fff;
+  margin-bottom: 16px;
+  text-align: center;
+}
+.footer-contact p { text-align: center; font-size: 13px; }
+.footer-hours .hours-list { font-size: 13px; text-align: center; line-height: 2; }
+.footer-social { margin-top: 16px; }
+.footer-social a {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 32px; height: 32px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 50%;
+  color: #fff;
+  font-size: 13px;
+  margin-right: 4px;
+  transition: background .3s;
+}
+.footer-social a:hover { background: var(--color-gold); }
+.payment-icons img { height: 28px; margin: 0 5px; filter: brightness(2); }
+#copyright {
+  background-color: #111018;
+  color: #888;
+  padding: 14px 0;
+  text-align: center;
+  font-size: 12px;
+}
+#copyright a { color: var(--color-gold); text-decoration: none; }
+
+@media (max-width: 767px) {
+  .badge-50 { left: 20px; top: 20px; width: 60px; height: 60px; font-size: 16px; }
+  .intro-quote { padding: 24px 20px; }
+  .intro-quote blockquote { font-size: 15px; }
+  .footer-col { margin-bottom: 32px; text-align: center; }
+}
